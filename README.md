@@ -10,6 +10,32 @@ Nairobi, Kenya
 
 ---
 
+## Featured Video Demonstrations
+
+Click a cover to watch the demonstration on YouTube. To add another video later, copy one block below, save a compressed cover in [`docs/media/`](docs/media/), and update the title, YouTube link, outcome and tools.
+
+### AI Does My Invoicing
+
+[![AI Does My Invoicing](docs/media/ai-does-my-invoicing.webp)](https://youtu.be/8SFpYiB48Cw)
+
+When a Trello work order moves to shipping, n8n finds the purchase order in Gmail, Gemini reads it, and fixed rules validate the invoice before a Xero draft is created for approval. About 5 hours saved a week.
+
+**Tools:** Trello, Gmail, n8n, Gemini, Xero, Google Drive
+
+[Watch on YouTube](https://youtu.be/8SFpYiB48Cw) | [Project documentation](projects/07-trello-xero-draft-invoicing/)
+
+### 3 Systems, 1 Answer
+
+[![3 Systems, 1 Answer](docs/media/three-systems-one-answer.webp)](https://youtu.be/32KoNQftmXk)
+
+n8n reconciles a Google Drive sales report, Trello paid orders and Xero invoices into ready, existing and exceptions reports, including an Excel exceptions file. 200 orders take about 2 hours instead of 10, saving about 8 hours per reconciliation.
+
+**Tools:** n8n, Google Drive, Trello, Xero, Excel
+
+[Watch on YouTube](https://youtu.be/32KoNQftmXk) | [Project documentation](projects/10-three-system-reconciliation/)
+
+---
+
 ## About This Repository
 
 My professional background is primarily in Operations, Supply Chain, Quality Management and Process Improvement.
@@ -218,10 +244,11 @@ The Collector builds a persistent pool of relevant intelligence. The Publisher r
 
 ## [07 — Trello to Xero Draft Invoicing](projects/07-trello-xero-draft-invoicing/)
 
-**Platform:** n8n • Trello • Gmail • PDF extraction • Xero API  
-**Status:** Active operational workflow / continuing refinement
+**Platform:** n8n • Trello • Gmail • Gemini • Xero • Google Drive  
+**Status:** Active operational workflow / continuing refinement  
+**Video:** [AI Does My Invoicing](https://youtu.be/8SFpYiB48Cw)
 
-An order-to-accounting process that reads eligible Trello work orders, retrieves original purchase-order correspondence, reconciles line items and amendments, checks Xero records and prepares **draft** invoices for accounting review. Duplicate and data-validation controls are part of the workflow; invoice approval and sending are not automated.
+An order-to-accounting process that starts when a work order moves to shipping in Trello, finds the customer purchase order in Gmail, uses Gemini to read it, and applies fixed rules for customer, products, prices and duplicates before preparing a **draft** Xero invoice with the PO attached. Invoice approval and sending stay with a person. About 5 hours saved a week.
 
 [View project →](projects/07-trello-xero-draft-invoicing/)
 
@@ -249,6 +276,18 @@ A two-stage shipping-administration system: one workflow extracts and validates 
 
 ---
 
+## [10: Three-System Sales Reconciliation](projects/10-three-system-reconciliation/)
+
+**Platform:** n8n • Google Drive • Trello • Xero • Excel  
+**Status:** Public video demonstration / architecture documentation  
+**Video:** [3 Systems, 1 Answer](https://youtu.be/32KoNQftmXk)
+
+A reconciliation workflow that compares a Google Drive sales report, Trello paid orders and Xero invoices without changing the ledger. Results are sorted into ready, existing and exceptions reports, with an Excel exceptions file for follow-up. 200 orders take about 2 hours instead of 10, saving about 8 hours per reconciliation.
+
+[View project →](projects/10-three-system-reconciliation/)
+
+---
+
 # Portfolio Map
 
 | Project | Primary Problem | Main Concepts |
@@ -262,6 +301,7 @@ A two-stage shipping-administration system: one workflow extracts and validates 
 | **Trello → Xero Draft Invoicing** | Re-entering work orders into accounting | Document extraction, reconciliation, draft controls, APIs |
 | **ChatGPT + Trello Work Orders** | Inconsistent manual order administration | Tool use, structured drafting, human checks |
 | **Shipping Preparation & Filing** | Repetitive postage data entry and document filing | CSV transformation, validation, Google Drive, Trello attachments |
+| **Three-System Sales Reconciliation** | Sales, orders and invoices that do not line up | Cross-system comparison, read-only accounting checks, exception reporting |
 
 ---
 
